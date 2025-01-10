@@ -11,3 +11,5 @@ Welcome to the DFTT_Community wiki!
 
 # 设备使用指南
 
+## Spirit
+[Spirit的音频输出](https://github.com/DFTTStudyGroup/DFTT_Community/wiki/%E5%85%B3%E4%BA%8ESpirit-4K%E7%9A%84%E9%9F%B3%E9%A2%91%E8%BE%93%E5%87%BA)
