@@ -1,3 +1,3 @@
-> 设备使用指南
-> > Spirit
-> > > Spirit的音频输出
+* 系内设备使用
+* * Spirit
+* * * Spirit的音频输出
