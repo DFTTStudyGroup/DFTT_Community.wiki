@@ -1,4 +1,4 @@
-Spirit的音频输出分为Main输出和Monitor输出。Main输出是一路双通道AES，输出接口通过110Ω转75Ω阻抗转换器转为75Ω同轴电缆传输。Monitor是双路平衡XLR输出，直接通过XLR线缆传输。
+Spirit的音频输出分为Main输出和Monitor输出。Main输出是一路双通道AES，输出接口通过110Ω转75Ω阻抗转换器转为75Ω同轴电缆传输。Monitor是两路独立的模拟平衡XLR输出，直接通过XLR线缆传输。
 
 <img src="https://github.com/user-attachments/assets/9ca284f8-2e15-4c68-867a-8727ac5d57d1" width="25%">
 
@@ -14,7 +14,7 @@ Spirit的音频输出分为Main输出和Monitor输出。Main输出是一路双�
 
 如果需要录制，建议使用AES加嵌到SDI，避免多次ADDA导致的失真。加嵌方式是将跳线架上的BNC跳至对应房间，在对应房间使用75Ω转110Ω阻抗转换器反向转换，再通过XLR转6.35大三芯线缆连接至BMD加嵌器。
 
-也可以通过最左侧上方的P5500录机加嵌，如图跳线即可。
+也可以通过最左侧机架上部的P5500录机加嵌，如图跳线即可。
 
 <img src="https://github.com/user-attachments/assets/bc383d5f-2411-4e07-8e4b-3cc68f491ff3" width="30%">
 
